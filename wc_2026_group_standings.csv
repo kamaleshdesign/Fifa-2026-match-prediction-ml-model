@@ -1,0 +1,49 @@
+Group,Position,Team,Points,Advances
+A,1,Mexico,9,Yes
+A,2,South Korea,6,Yes
+A,3,Czechia,3,No
+A,4,South Africa,0,No
+B,1,Switzerland,9,Yes
+B,2,Canada,6,Yes
+B,3,Qatar,3,No
+B,4,Bosnia and Herzegovina,0,No
+C,1,Brazil,9,Yes
+C,2,Morocco,6,Yes
+C,3,Scotland,3,No
+C,4,Haiti,0,No
+D,1,USA,9,Yes
+D,2,Australia,6,Yes
+D,3,Türkiye,3,No
+D,4,Paraguay,0,No
+E,1,Germany,9,Yes
+E,2,Ecuador,6,Yes
+E,3,Ivory Coast,3,No
+E,4,Curaçao,0,No
+F,1,Netherlands,9,Yes
+F,2,Japan,6,Yes
+F,3,Sweden,3,No
+F,4,Tunisia,0,No
+G,1,Belgium,9,Yes
+G,2,Iran,6,Yes
+G,3,Egypt,3,No
+G,4,New Zealand,0,No
+H,1,Spain,9,Yes
+H,2,Uruguay,6,Yes
+H,3,Saudi Arabia,3,No
+H,4,Cape Verde,0,No
+I,1,France,9,Yes
+I,2,Senegal,6,Yes
+I,3,Norway,3,No
+I,4,Iraq,0,No
+J,1,Argentina,9,Yes
+J,2,Austria,6,Yes
+J,3,Algeria,3,No
+J,4,Jordan,0,No
+K,1,Portugal,9,Yes
+K,2,Colombia,6,Yes
+K,3,Uzbekistan,3,No
+K,4,DR Congo,0,No
+L,1,England,9,Yes
+L,2,Croatia,6,Yes
+L,3,Panama,3,No
+L,4,Ghana,0,No

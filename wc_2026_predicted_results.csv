@@ -1,0 +1,73 @@
+Group,Date,Team 1,Rank 1,Team 2,Rank 2,Predicted,Winner,Confidence,P(T1 Win),P(Draw),P(T2 Win)
+A,2026-06-11,Mexico,15,South Africa,60,home_win,Mexico,67.1%,67.1%,23.0%,9.9%
+A,2026-06-11,South Korea,25,Czechia,41,home_win,South Korea,52.1%,52.1%,28.3%,19.6%
+A,2026-06-18,South Korea,25,Mexico,15,away_win,Mexico,37.8%,30.1%,32.1%,37.8%
+A,2026-06-18,Czechia,41,South Africa,60,home_win,Czechia,48.4%,48.4%,28.5%,23.1%
+A,2026-06-24,Czechia,41,Mexico,15,away_win,Mexico,42.2%,30.8%,27.0%,42.2%
+A,2026-06-24,South Africa,60,South Korea,25,away_win,South Korea,53.9%,19.3%,26.8%,53.9%
+B,2026-06-12,Canada,30,Bosnia and Herzegovina,52,home_win,Canada,49.3%,49.3%,28.4%,22.2%
+B,2026-06-13,Qatar,35,Switzerland,19,away_win,Switzerland,38.4%,35.0%,26.6%,38.4%
+B,2026-06-18,Switzerland,19,Bosnia and Herzegovina,52,home_win,Switzerland,46.3%,46.3%,35.1%,18.7%
+B,2026-06-19,Canada,30,Qatar,35,home_win,Canada,50.6%,50.6%,26.2%,23.2%
+B,2026-06-24,Switzerland,19,Canada,30,home_win,Switzerland,38.8%,38.8%,36.8%,24.3%
+B,2026-06-24,Bosnia and Herzegovina,52,Qatar,35,away_win,Qatar,43.0%,25.8%,31.2%,43.0%
+C,2026-06-13,Brazil,6,Morocco,8,home_win,Brazil,66.3%,66.3%,25.3%,8.4%
+C,2026-06-13,Haiti,83,Scotland,47,away_win,Scotland,51.8%,22.7%,25.5%,51.8%
+C,2026-06-19,Brazil,6,Scotland,47,home_win,Brazil,77.5%,77.5%,17.9%,4.6%
+C,2026-06-19,Morocco,8,Haiti,83,home_win,Morocco,71.6%,71.6%,20.1%,8.3%
+C,2026-06-24,Scotland,47,Brazil,6,away_win,Brazil,74.6%,6.3%,19.1%,74.6%
+C,2026-06-24,Morocco,8,Haiti,83,home_win,Morocco,71.6%,71.6%,20.1%,8.3%
+D,2026-06-12,USA,16,Paraguay,64,home_win,USA,56.2%,56.2%,26.0%,17.8%
+D,2026-06-13,Australia,26,Türkiye,42,home_win,Australia,39.3%,39.3%,34.0%,26.7%
+D,2026-06-19,USA,16,Australia,26,home_win,USA,41.2%,41.2%,32.4%,26.4%
+D,2026-06-20,Türkiye,42,Paraguay,64,home_win,Türkiye,38.9%,38.9%,27.5%,33.6%
+D,2026-06-25,Türkiye,42,USA,16,away_win,USA,50.4%,20.4%,29.3%,50.4%
+D,2026-06-25,Paraguay,64,Australia,26,away_win,Australia,43.9%,24.8%,31.3%,43.9%
+E,2026-06-14,Germany,10,Curaçao,81,home_win,Germany,76.5%,76.5%,19.0%,4.5%
+E,2026-06-14,Ivory Coast,33,Ecuador,24,away_win,Ecuador,37.9%,30.5%,31.6%,37.9%
+E,2026-06-20,Germany,10,Ivory Coast,33,home_win,Germany,63.2%,63.2%,27.9%,8.9%
+E,2026-06-20,Ecuador,24,Curaçao,81,home_win,Ecuador,62.9%,62.9%,23.4%,13.7%
+E,2026-06-25,Ecuador,24,Germany,10,away_win,Germany,62.9%,11.8%,25.2%,62.9%
+E,2026-06-25,Curaçao,81,Ivory Coast,33,away_win,Ivory Coast,45.6%,26.4%,28.0%,45.6%
+F,2026-06-14,Netherlands,7,Japan,18,home_win,Netherlands,55.5%,55.5%,28.7%,15.8%
+F,2026-06-14,Sweden,39,Tunisia,40,home_win,Sweden,42.9%,42.9%,30.5%,26.6%
+F,2026-06-20,Netherlands,7,Sweden,39,home_win,Netherlands,53.5%,53.5%,29.4%,17.1%
+F,2026-06-20,Tunisia,40,Japan,18,away_win,Japan,40.3%,27.0%,32.7%,40.3%
+F,2026-06-26,Japan,18,Sweden,39,home_win,Japan,39.8%,39.8%,30.3%,30.0%
+F,2026-06-26,Tunisia,40,Netherlands,7,away_win,Netherlands,54.9%,16.9%,28.2%,54.9%
+G,2026-06-15,Belgium,9,Egypt,29,home_win,Belgium,51.1%,51.1%,32.4%,16.5%
+G,2026-06-15,Iran,21,New Zealand,95,home_win,Iran,75.7%,75.7%,16.8%,7.5%
+G,2026-06-21,Belgium,9,Iran,21,home_win,Belgium,49.0%,49.0%,32.1%,19.0%
+G,2026-06-21,New Zealand,95,Egypt,29,away_win,Egypt,56.5%,17.7%,25.8%,56.5%
+G,2026-06-26,Egypt,29,Iran,21,away_win,Iran,36.6%,32.0%,31.4%,36.6%
+G,2026-06-26,New Zealand,95,Belgium,9,away_win,Belgium,75.0%,7.2%,17.8%,75.0%
+H,2026-06-15,Spain,2,Cape Verde,70,home_win,Spain,73.1%,73.1%,20.6%,6.3%
+H,2026-06-15,Saudi Arabia,57,Uruguay,17,away_win,Uruguay,53.7%,20.9%,25.3%,53.7%
+H,2026-06-21,Spain,2,Saudi Arabia,57,home_win,Spain,75.6%,75.6%,18.0%,6.3%
+H,2026-06-21,Uruguay,17,Cape Verde,70,home_win,Uruguay,69.5%,69.5%,22.2%,8.3%
+H,2026-06-26,Cape Verde,70,Saudi Arabia,57,away_win,Saudi Arabia,40.4%,32.6%,27.1%,40.4%
+H,2026-06-26,Uruguay,17,Spain,2,away_win,Spain,41.0%,24.1%,34.9%,41.0%
+I,2026-06-16,France,1,Senegal,14,home_win,France,44.7%,44.7%,35.0%,20.3%
+I,2026-06-16,Iraq,61,Norway,44,away_win,Norway,39.6%,31.6%,28.8%,39.6%
+I,2026-06-22,France,1,Iraq,61,home_win,France,70.1%,70.1%,22.6%,7.3%
+I,2026-06-22,Norway,44,Senegal,14,away_win,Senegal,53.5%,15.1%,31.4%,53.5%
+I,2026-06-26,Norway,44,France,1,away_win,France,62.4%,12.4%,25.2%,62.4%
+I,2026-06-26,Senegal,14,Iraq,61,home_win,Senegal,63.8%,63.8%,23.8%,12.4%
+J,2026-06-16,Argentina,3,Algeria,36,home_win,Argentina,70.9%,70.9%,21.6%,7.5%
+J,2026-06-17,Austria,23,Jordan,68,home_win,Austria,58.2%,58.2%,26.1%,15.7%
+J,2026-06-22,Argentina,3,Austria,23,home_win,Argentina,66.4%,66.4%,24.8%,8.9%
+J,2026-06-23,Jordan,68,Algeria,36,away_win,Algeria,51.0%,21.8%,27.2%,51.0%
+J,2026-06-27,Algeria,36,Austria,23,home_win,Algeria,39.1%,39.1%,30.6%,30.3%
+J,2026-06-27,Jordan,68,Argentina,3,away_win,Argentina,77.0%,6.4%,16.6%,77.0%
+K,2026-06-17,Portugal,5,DR Congo,51,home_win,Portugal,66.9%,66.9%,25.6%,7.6%
+K,2026-06-17,Uzbekistan,62,Colombia,13,away_win,Colombia,55.4%,17.7%,26.9%,55.4%
+K,2026-06-23,Portugal,5,Uzbekistan,62,home_win,Portugal,66.1%,66.1%,23.8%,10.1%
+K,2026-06-23,Colombia,13,DR Congo,51,home_win,Colombia,63.1%,63.1%,27.2%,9.7%
+K,2026-06-27,Colombia,13,Portugal,5,away_win,Portugal,36.5%,30.5%,33.0%,36.5%
+K,2026-06-27,DR Congo,51,Uzbekistan,62,home_win,DR Congo,41.6%,41.6%,27.1%,31.3%
+L,2026-06-17,England,4,Croatia,11,home_win,England,40.3%,40.3%,35.1%,24.6%
+L,2026-06-17,Ghana,65,Panama,53,home_win,Ghana,38.2%,38.2%,28.6%,33.2%
+L,2026-06-23,England,4,Ghana,65,home_win,England,66.3%,66.3%,24.3%,9.4%
+L,2026-06-23,Croatia,11,Panama,53,home_win,Croatia,61.1%,61.1%,25.8%,13.2%
+L,2026-06-27,Panama,53,England,4,away_win,England,61.6%,14.4%,24.0%,61.6%
+L,2026-06-27,Croatia,11,Ghana,65,home_win,Croatia,64.1%,64.1%,23.9%,12.0%

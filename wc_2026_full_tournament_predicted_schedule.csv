@@ -1,0 +1,105 @@
+Match ID,Stage,Group,Date,Venue,City,Country,Team 1,Rank 1,Team 2,Rank 2,Predicted,Winner,Confidence,P(T1 Win),P(Draw),P(T2 Win)
+1,Group Stage,A,2026-06-11,Estadio Azteca,Mexico City,Mexico,Mexico,15,South Africa,60,home_win,Mexico,67.1%,67.1%,23.0%,9.9%
+2,Group Stage,A,2026-06-11,Estadio Akron,Guadalajara,Mexico,South Korea,25,Czechia,41,home_win,South Korea,52.1%,52.1%,28.3%,19.6%
+3,Group Stage,A,2026-06-18,Estadio Akron,Guadalajara,Mexico,South Korea,25,Mexico,15,away_win,Mexico,37.8%,30.1%,32.1%,37.8%
+4,Group Stage,A,2026-06-18,Estadio Akron,Guadalajara,Mexico,Czechia,41,South Africa,60,home_win,Czechia,48.4%,48.4%,28.5%,23.1%
+5,Group Stage,A,2026-06-24,Estadio Azteca,Mexico City,Mexico,Czechia,41,Mexico,15,away_win,Mexico,42.2%,30.8%,27.0%,42.2%
+6,Group Stage,A,2026-06-24,Estadio Azteca,Mexico City,Mexico,South Africa,60,South Korea,25,away_win,South Korea,53.9%,19.3%,26.8%,53.9%
+7,Group Stage,B,2026-06-12,BMO Field,Toronto,Canada,Canada,30,Bosnia and Herzegovina,52,home_win,Canada,49.3%,49.3%,28.4%,22.2%
+8,Group Stage,B,2026-06-13,Lumen Field,Seattle,USA,Qatar,35,Switzerland,19,away_win,Switzerland,38.4%,35.0%,26.6%,38.4%
+9,Group Stage,B,2026-06-18,BC Place,Vancouver,Canada,Switzerland,19,Bosnia and Herzegovina,52,home_win,Switzerland,46.3%,46.3%,35.1%,18.7%
+10,Group Stage,B,2026-06-19,BC Place,Vancouver,Canada,Canada,30,Qatar,35,home_win,Canada,50.6%,50.6%,26.2%,23.2%
+11,Group Stage,B,2026-06-24,BC Place,Vancouver,Canada,Switzerland,19,Canada,30,home_win,Switzerland,38.8%,38.8%,36.8%,24.3%
+12,Group Stage,B,2026-06-24,BMO Field,Toronto,Canada,Bosnia and Herzegovina,52,Qatar,35,away_win,Qatar,43.0%,25.8%,31.2%,43.0%
+13,Group Stage,C,2026-06-13,MetLife Stadium,East Rutherford,USA,Brazil,6,Morocco,8,home_win,Brazil,66.3%,66.3%,25.3%,8.4%
+14,Group Stage,C,2026-06-13,Gillette Stadium,Foxborough,USA,Haiti,83,Scotland,47,away_win,Scotland,51.8%,22.7%,25.5%,51.8%
+15,Group Stage,C,2026-06-19,MetLife Stadium,East Rutherford,USA,Brazil,6,Scotland,47,home_win,Brazil,77.5%,77.5%,17.9%,4.6%
+16,Group Stage,C,2026-06-19,MetLife Stadium,East Rutherford,USA,Morocco,8,Haiti,83,home_win,Morocco,71.6%,71.6%,20.1%,8.3%
+17,Group Stage,C,2026-06-24,Gillette Stadium,Foxborough,USA,Scotland,47,Brazil,6,away_win,Brazil,74.6%,6.3%,19.1%,74.6%
+18,Group Stage,C,2026-06-24,Gillette Stadium,Foxborough,USA,Morocco,8,Haiti,83,home_win,Morocco,71.6%,71.6%,20.1%,8.3%
+19,Group Stage,D,2026-06-12,SoFi Stadium,Inglewood,USA,USA,16,Paraguay,64,home_win,USA,56.2%,56.2%,26.0%,17.8%
+20,Group Stage,D,2026-06-13,MetLife Stadium,East Rutherford,USA,Australia,26,Türkiye,42,home_win,Australia,39.3%,39.3%,34.0%,26.7%
+21,Group Stage,D,2026-06-19,Lincoln Financial Field,Philadelphia,USA,USA,16,Australia,26,home_win,USA,41.2%,41.2%,32.4%,26.4%
+22,Group Stage,D,2026-06-20,MetLife Stadium,East Rutherford,USA,Türkiye,42,Paraguay,64,home_win,Türkiye,38.9%,38.9%,27.5%,33.6%
+23,Group Stage,D,2026-06-25,AT&T Stadium,Arlington,USA,Türkiye,42,USA,16,away_win,USA,50.4%,20.4%,29.3%,50.4%
+24,Group Stage,D,2026-06-25,AT&T Stadium,Arlington,USA,Paraguay,64,Australia,26,away_win,Australia,43.9%,24.8%,31.3%,43.9%
+25,Group Stage,E,2026-06-14,NRG Stadium,Houston,USA,Germany,10,Curaçao,81,home_win,Germany,76.5%,76.5%,19.0%,4.5%
+26,Group Stage,E,2026-06-14,Lincoln Financial Field,Philadelphia,USA,Ivory Coast,33,Ecuador,24,away_win,Ecuador,37.9%,30.5%,31.6%,37.9%
+27,Group Stage,E,2026-06-20,NRG Stadium,Houston,USA,Germany,10,Ivory Coast,33,home_win,Germany,63.2%,63.2%,27.9%,8.9%
+28,Group Stage,E,2026-06-20,Mercedes-Benz Stadium,Atlanta,USA,Ecuador,24,Curaçao,81,home_win,Ecuador,62.9%,62.9%,23.4%,13.7%
+29,Group Stage,E,2026-06-25,AT&T Stadium,Arlington,USA,Ecuador,24,Germany,10,away_win,Germany,62.9%,11.8%,25.2%,62.9%
+30,Group Stage,E,2026-06-25,AT&T Stadium,Arlington,USA,Curaçao,81,Ivory Coast,33,away_win,Ivory Coast,45.6%,26.4%,28.0%,45.6%
+31,Group Stage,F,2026-06-14,AT&T Stadium,Arlington,USA,Netherlands,7,Japan,18,home_win,Netherlands,55.5%,55.5%,28.7%,15.8%
+32,Group Stage,F,2026-06-14,Estadio BBVA,Monterrey,Mexico,Sweden,39,Tunisia,40,home_win,Sweden,42.9%,42.9%,30.5%,26.6%
+33,Group Stage,F,2026-06-20,NRG Stadium,Houston,USA,Netherlands,7,Sweden,39,home_win,Netherlands,53.5%,53.5%,29.4%,17.1%
+34,Group Stage,F,2026-06-20,Estadio BBVA,Monterrey,Mexico,Tunisia,40,Japan,18,away_win,Japan,40.3%,27.0%,32.7%,40.3%
+35,Group Stage,F,2026-06-26,AT&T Stadium,Arlington,USA,Japan,18,Sweden,39,home_win,Japan,39.8%,39.8%,30.3%,30.0%
+36,Group Stage,F,2026-06-26,AT&T Stadium,Arlington,USA,Tunisia,40,Netherlands,7,away_win,Netherlands,54.9%,16.9%,28.2%,54.9%
+37,Group Stage,G,2026-06-15,Lumen Field,Seattle,USA,Belgium,9,Egypt,29,home_win,Belgium,51.1%,51.1%,32.4%,16.5%
+38,Group Stage,G,2026-06-15,SoFi Stadium,Inglewood,USA,Iran,21,New Zealand,95,home_win,Iran,75.7%,75.7%,16.8%,7.5%
+39,Group Stage,G,2026-06-21,SoFi Stadium,Inglewood,USA,Belgium,9,Iran,21,home_win,Belgium,49.0%,49.0%,32.1%,19.0%
+40,Group Stage,G,2026-06-21,Lumen Field,Seattle,USA,New Zealand,95,Egypt,29,away_win,Egypt,56.5%,17.7%,25.8%,56.5%
+41,Group Stage,G,2026-06-26,Lumen Field,Seattle,USA,Egypt,29,Iran,21,away_win,Iran,36.6%,32.0%,31.4%,36.6%
+42,Group Stage,G,2026-06-26,SoFi Stadium,Inglewood,USA,New Zealand,95,Belgium,9,away_win,Belgium,75.0%,7.2%,17.8%,75.0%
+43,Group Stage,H,2026-06-15,Mercedes-Benz Stadium,Atlanta,USA,Spain,2,Cape Verde,70,home_win,Spain,73.1%,73.1%,20.6%,6.3%
+44,Group Stage,H,2026-06-15,Hard Rock Stadium,Miami,USA,Saudi Arabia,57,Uruguay,17,away_win,Uruguay,53.7%,20.9%,25.3%,53.7%
+45,Group Stage,H,2026-06-21,Estadio Akron,Guadalajara,Mexico,Spain,2,Saudi Arabia,57,home_win,Spain,75.6%,75.6%,18.0%,6.3%
+46,Group Stage,H,2026-06-21,Hard Rock Stadium,Miami,USA,Uruguay,17,Cape Verde,70,home_win,Uruguay,69.5%,69.5%,22.2%,8.3%
+47,Group Stage,H,2026-06-26,Estadio Akron,Guadalajara,Mexico,Cape Verde,70,Saudi Arabia,57,away_win,Saudi Arabia,40.4%,32.6%,27.1%,40.4%
+48,Group Stage,H,2026-06-26,Estadio Akron,Guadalajara,Mexico,Uruguay,17,Spain,2,away_win,Spain,41.0%,24.1%,34.9%,41.0%
+49,Group Stage,I,2026-06-16,MetLife Stadium,East Rutherford,USA,France,1,Senegal,14,home_win,France,44.7%,44.7%,35.0%,20.3%
+50,Group Stage,I,2026-06-16,Gillette Stadium,Foxborough,USA,Iraq,61,Norway,44,away_win,Norway,39.6%,31.6%,28.8%,39.6%
+51,Group Stage,I,2026-06-22,Lincoln Financial Field,Philadelphia,USA,France,1,Iraq,61,home_win,France,70.1%,70.1%,22.6%,7.3%
+52,Group Stage,I,2026-06-22,Gillette Stadium,Foxborough,USA,Norway,44,Senegal,14,away_win,Senegal,53.5%,15.1%,31.4%,53.5%
+53,Group Stage,I,2026-06-26,MetLife Stadium,East Rutherford,USA,Norway,44,France,1,away_win,France,62.4%,12.4%,25.2%,62.4%
+54,Group Stage,I,2026-06-26,MetLife Stadium,East Rutherford,USA,Senegal,14,Iraq,61,home_win,Senegal,63.8%,63.8%,23.8%,12.4%
+55,Group Stage,J,2026-06-16,Arrowhead Stadium,Kansas City,USA,Argentina,3,Algeria,36,home_win,Argentina,70.9%,70.9%,21.6%,7.5%
+56,Group Stage,J,2026-06-17,AT&T Stadium,Arlington,USA,Austria,23,Jordan,68,home_win,Austria,58.2%,58.2%,26.1%,15.7%
+57,Group Stage,J,2026-06-22,AT&T Stadium,Arlington,USA,Argentina,3,Austria,23,home_win,Argentina,66.4%,66.4%,24.8%,8.9%
+58,Group Stage,J,2026-06-23,AT&T Stadium,Arlington,USA,Jordan,68,Algeria,36,away_win,Algeria,51.0%,21.8%,27.2%,51.0%
+59,Group Stage,J,2026-06-27,Arrowhead Stadium,Kansas City,USA,Algeria,36,Austria,23,home_win,Algeria,39.1%,39.1%,30.6%,30.3%
+60,Group Stage,J,2026-06-27,AT&T Stadium,Arlington,USA,Jordan,68,Argentina,3,away_win,Argentina,77.0%,6.4%,16.6%,77.0%
+61,Group Stage,K,2026-06-17,NRG Stadium,Houston,USA,Portugal,5,DR Congo,51,home_win,Portugal,66.9%,66.9%,25.6%,7.6%
+62,Group Stage,K,2026-06-17,Estadio Azteca,Mexico City,Mexico,Uzbekistan,62,Colombia,13,away_win,Colombia,55.4%,17.7%,26.9%,55.4%
+63,Group Stage,K,2026-06-23,Arrowhead Stadium,Kansas City,USA,Portugal,5,Uzbekistan,62,home_win,Portugal,66.1%,66.1%,23.8%,10.1%
+64,Group Stage,K,2026-06-23,Arrowhead Stadium,Kansas City,USA,Colombia,13,DR Congo,51,home_win,Colombia,63.1%,63.1%,27.2%,9.7%
+65,Group Stage,K,2026-06-27,Hard Rock Stadium,Miami,USA,Colombia,13,Portugal,5,away_win,Portugal,36.5%,30.5%,33.0%,36.5%
+66,Group Stage,K,2026-06-27,Hard Rock Stadium,Miami,USA,DR Congo,51,Uzbekistan,62,home_win,DR Congo,41.6%,41.6%,27.1%,31.3%
+67,Group Stage,L,2026-06-17,AT&T Stadium,Arlington,USA,England,4,Croatia,11,home_win,England,40.3%,40.3%,35.1%,24.6%
+68,Group Stage,L,2026-06-17,BMO Field,Toronto,Canada,Ghana,65,Panama,53,home_win,Ghana,38.2%,38.2%,28.6%,33.2%
+69,Group Stage,L,2026-06-23,Gillette Stadium,Foxborough,USA,England,4,Ghana,65,home_win,England,66.3%,66.3%,24.3%,9.4%
+70,Group Stage,L,2026-06-23,BMO Field,Toronto,Canada,Croatia,11,Panama,53,home_win,Croatia,61.1%,61.1%,25.8%,13.2%
+71,Group Stage,L,2026-06-27,MetLife Stadium,East Rutherford,USA,Panama,53,England,4,away_win,England,61.6%,14.4%,24.0%,61.6%
+72,Group Stage,L,2026-06-27,MetLife Stadium,East Rutherford,USA,Croatia,11,Ghana,65,home_win,Croatia,64.1%,64.1%,23.9%,12.0%
+73,Round of 32,Knockout,2026-06-28,MetLife Stadium,East Rutherford,USA,Mexico,15,Canada,30,home_win,Mexico,79.9%,56.2%,0.0%,14.2%
+74,Round of 32,Knockout,2026-06-28,AT&T Stadium,Arlington,USA,Switzerland,19,South Korea,25,away_win,South Korea,58.0%,27.0%,0.0%,37.4%
+75,Round of 32,Knockout,2026-06-29,NRG Stadium,Houston,USA,Brazil,6,Australia,26,home_win,Brazil,89.9%,67.8%,0.0%,7.6%
+76,Round of 32,Knockout,2026-06-29,Rose Bowl,Pasadena,USA,USA,16,Morocco,8,away_win,Morocco,54.0%,29.4%,0.0%,34.5%
+77,Round of 32,Knockout,2026-06-30,SoFi Stadium,Inglewood,USA,Germany,10,Japan,18,home_win,Germany,83.5%,59.4%,0.0%,11.7%
+78,Round of 32,Knockout,2026-06-30,Lumen Field,Seattle,USA,Netherlands,7,Ecuador,24,home_win,Netherlands,80.4%,57.8%,0.0%,14.1%
+79,Round of 32,Knockout,2026-07-01,Mercedes-Benz Stadium,Atlanta,USA,Belgium,9,Uruguay,17,home_win,Belgium,67.8%,49.0%,0.0%,23.3%
+80,Round of 32,Knockout,2026-07-01,Hard Rock Stadium,Miami,USA,Spain,2,Iran,21,home_win,Spain,77.2%,52.9%,0.0%,15.6%
+81,Round of 32,Knockout,2026-07-02,Lincoln Financial Field,Philadelphia,USA,France,1,Algeria,36,home_win,France,85.3%,64.4%,0.0%,11.1%
+82,Round of 32,Knockout,2026-07-02,Arrowhead Stadium,Kansas City,USA,Argentina,3,Senegal,14,home_win,Argentina,78.3%,52.4%,0.0%,14.5%
+83,Round of 32,Knockout,2026-07-03,Gillette Stadium,Foxborough,USA,Portugal,5,Croatia,11,home_win,Portugal,60.8%,41.7%,0.0%,26.8%
+84,Round of 32,Knockout,2026-07-03,BC Place,Vancouver,Canada,England,4,Colombia,13,home_win,England,73.5%,50.5%,0.0%,18.2%
+85,Round of 32,Knockout,2026-07-03,BMO Field,Toronto,Canada,Austria,23,Egypt,29,home_win,Austria,59.6%,40.3%,0.0%,27.3%
+86,Round of 32,Knockout,2026-07-03,Estadio BBVA,Monterrey,Mexico,Ivory Coast,33,Qatar,35,home_win,Ivory Coast,67.9%,49.9%,0.0%,23.6%
+87,Round of 32,Knockout,2026-07-04,Estadio Akron,Guadalajara,Mexico,Sweden,39,Czechia,41,home_win,Sweden,60.4%,41.2%,0.0%,27.0%
+88,Round of 32,Knockout,2026-07-04,Estadio Azteca,Mexico City,Mexico,Türkiye,42,Norway,44,home_win,Türkiye,52.8%,36.3%,0.0%,32.4%
+89,Round of 16,Knockout,2026-07-04,AT&T Stadium,Arlington,USA,Mexico,15,South Korea,25,home_win,Mexico,64.2%,44.0%,0.0%,24.5%
+90,Round of 16,Knockout,2026-07-05,MetLife Stadium,East Rutherford,USA,Brazil,6,Morocco,8,home_win,Brazil,88.7%,66.3%,0.0%,8.4%
+91,Round of 16,Knockout,2026-07-05,Rose Bowl,Pasadena,USA,Germany,10,Netherlands,7,home_win,Germany,59.9%,37.6%,0.0%,25.2%
+92,Round of 16,Knockout,2026-07-06,NRG Stadium,Houston,USA,Belgium,9,Spain,2,away_win,Spain,60.6%,25.5%,0.0%,39.1%
+93,Round of 16,Knockout,2026-07-06,SoFi Stadium,Inglewood,USA,France,1,Argentina,3,away_win,Argentina,62.8%,24.9%,0.0%,41.9%
+94,Round of 16,Knockout,2026-07-07,Lumen Field,Seattle,USA,Portugal,5,England,4,away_win,England,61.9%,25.2%,0.0%,40.9%
+95,Round of 16,Knockout,2026-07-07,Hard Rock Stadium,Miami,USA,Austria,23,Ivory Coast,33,home_win,Austria,62.2%,42.5%,0.0%,25.8%
+96,Round of 16,Knockout,2026-07-07,Mercedes-Benz Stadium,Atlanta,USA,Sweden,39,Türkiye,42,home_win,Sweden,65.9%,44.6%,0.0%,23.1%
+97,Quarter-final,Knockout,2026-07-09,AT&T Stadium,Arlington,USA,Mexico,15,Brazil,6,away_win,Brazil,76.4%,17.0%,0.0%,54.9%
+98,Quarter-final,Knockout,2026-07-10,MetLife Stadium,East Rutherford,USA,Germany,10,Spain,2,home_win,Germany,57.0%,35.6%,0.0%,26.9%
+99,Quarter-final,Knockout,2026-07-10,Rose Bowl,Pasadena,USA,Argentina,3,England,4,home_win,Argentina,65.6%,43.5%,0.0%,22.8%
+100,Quarter-final,Knockout,2026-07-11,NRG Stadium,Houston,USA,Austria,23,Sweden,39,home_win,Austria,50.5%,34.8%,0.0%,34.1%
+101,Semi-final,Knockout,2026-07-14,AT&T Stadium,Arlington,USA,Brazil,6,Germany,10,home_win,Brazil,69.0%,47.8%,0.0%,21.5%
+102,Semi-final,Knockout,2026-07-15,MetLife Stadium,East Rutherford,USA,Argentina,3,Austria,23,home_win,Argentina,88.2%,66.4%,0.0%,8.9%
+103,3rd Place Match,Knockout,2026-07-18,Hard Rock Stadium,Miami,USA,Germany,10,Austria,23,home_win,Germany,85.3%,60.6%,0.0%,10.4%
+104,Final,Knockout,2026-07-19,MetLife Stadium,East Rutherford,USA,Brazil,6,Argentina,3,home_win,Brazil,58.1%,37.1%,0.0%,26.8%

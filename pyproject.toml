@@ -1,0 +1,18 @@
+[project]
+name = "fifa"
+version = "0.1.0"
+description = "End-to-end ML pipeline to predict FIFA World Cup 2026 match outcomes and simulate all 104 fixtures using historical rankings, form, and head-to-head data."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "matplotlib",
+    "pandas",
+    "uvicorn",
+    "gunicorn==19.9.0",
+    "ipykernel",
+    "uvloop",
+    "httptools"
+]
