@@ -29,14 +29,14 @@ Trained on **9,400+ international matches** and **67,000+ FIFA ranking records**
 
 ## 🏆 Key Predictions vs Actual Results
 
-> **🔴 LIVE — Actual Results** from FIFA World Cup 2026 (vs model predictions):
+> **Tournament finished.** Actual results from the FIFA World Cup 2026, next to what the model predicted:
 
 ### 🏅 Final Standings
 
 | Place | Team | Note |
 |:---:|---|---|
-| 🥇 Champion | **TBD** | Final: Spain vs Argentina — July 19, 2026 @ MetLife Stadium (3 PM ET) |
-| 🥈 Runner-Up | **TBD** | — |
+| 🥇 Champion | **Spain** 🇪🇸 | Beat Argentina **1–0** after extra time (Jul 19, MetLife Stadium). Ferran Torres, 106' |
+| 🥈 Runner-Up | **Argentina** 🇦🇷 | — |
 | 🥉 Third Place | **England** 🏴󠁧󠁢󠁥󠁮󠁧󠁿 | Defeated France **6–4** (Jul 18, Miami Stadium) — Bukayo Saka hat-trick! |
 | 4th Place | **France** 🇫🇷 | — |
 
@@ -60,9 +60,11 @@ Trained on **9,400+ international matches** and **67,000+ FIFA ranking records**
 | Semi-Final | France vs Spain | 🇪🇸 Spain (33.8%) | 🇪🇸 **Spain 2–0 France** | ✅ Correct |
 | Semi-Final | Argentina vs England | 🇦🇷 Argentina (44.4%) | 🇦🇷 **Argentina 2–1 England** | ✅ Correct |
 | 3rd Place | France vs England | 🇫🇷 France (32.4%) | 🏴󠁧󠁢󠁥󠁮󠁧󠁿 **England 6–4 France** | ❌ Wrong |
-| **Final** | Spain vs Argentina | 🇦🇷 Argentina (36.2%) | ⏳ *Today — Jul 19, 2026* | 🔴 Live |
+| **Final** | Spain vs Argentina | 🇦🇷 Argentina (36.2%) | 🇪🇸 **Spain 1–0 Argentina** (a.e.t.) | ❌ Wrong |
 
-> 🎯 **Model accuracy on completed knock-out matches: 2 / 3 correct (66.7%)**
+> 🎯 **Model accuracy from the semi-finals on: 2 / 4 correct (50%)**
+>
+> Four matches is far too small a sample to judge the model. The cross-validated accuracy below (about 58%) is the better guide.
 >
 > ❌ The 3rd-place match prediction was wrong — England beat France **6–4** in a thrilling encounter (Bukayo Saka hat-trick, Mbappé scored twice).
 
@@ -190,7 +192,7 @@ Model evaluation dashboard (test vs. CV accuracy comparison + confusion matrix):
 ## 📂 Project Structure
 
 ```text
-fifa-wc2026-prediction/
+Fifa-2026-match-prediction-ml-model/
 │
 ├── data/
 │   ├── wc_2026_fixtures.csv              # Complete official WC 2026 fixture list (104 matches)
@@ -213,7 +215,7 @@ fifa-wc2026-prediction/
 ├── wc_2026_full_tournament_predicted_schedule.csv   # Predicted results for all 104 matches
 ├── wc_2026_group_standings.csv                      # Simulated group standings (Groups A–L)
 ├── wc_2026_predicted_results.csv                    # Condensed predicted match results
-├── wc_2026_live_retrained_predictions.csv           # 🔴 LIVE — Semi/Final predictions after QF retrain
+├── wc_2026_live_retrained_predictions.csv           # Semi-final and final predictions after QF retrain
 ├── wc_2026_semifinal_final_predictions.png          # Semi-final & final prediction chart
 ├── wc2026_predictions.png                           # Group stage match predictions chart
 ├── eda_matches.png                                  # EDA visualisation
@@ -237,8 +239,8 @@ fifa-wc2026-prediction/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/kamaleshs/fifa-wc2026-prediction.git
-cd fifa-wc2026-prediction
+git clone https://github.com/kamaleshdesign/Fifa-2026-match-prediction-ml-model.git
+cd Fifa-2026-match-prediction-ml-model
 ```
 
 ### 2. Install Dependencies
